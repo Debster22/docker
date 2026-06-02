@@ -1,6 +1,6 @@
 Markdown
 ## Student
-- Name: Ivanchenko R.S.
+- Name: Ivanchenko
 - Group: 232он
 
 ## Практичне заняття №2 — NestJS + PostgreSQL + Redis
