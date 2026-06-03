@@ -1,5 +1,5 @@
 ## Student
-- Name: <Ivanchenko>
+- Name: <Ivanchenko R.S.>
 - Group: <232/2 он>
  
 ## Практичне заняття №6 — Interceptors + Exception Filters + Swagger
